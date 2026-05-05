@@ -7,6 +7,7 @@ const Navbar = ({ toggleDark, dark }) => {
             <Link to="/">Home</Link>
             <Link to="/users">Usuarios</Link>
             <Link to="/settings">Configuracion</Link>
+            <Link to="/chat">ChatGPT</Link>
             <button
                 onClick={toggleDark}
                 className="bg-white text-black px-3 py-1 rounded-xl">

@@ -18,6 +18,11 @@ const Settings = () => {
         { value: "DOG", label: "Perros" },
         { value: "COUNTRIES", label: "Paises" },
         { value: "NASA", label: "NASA" },
+        { value: "SUPERHERO", label: "Superhéroes" },
+        { value: "POKEMON", label: "Pokémon" },
+        { value: "COVID", label: "COVID-19" },
+        { value: "JSONPLACEHOLDER", label: "JSONPlaceholder" },
+        { value: "MARVEL", label: "Marvel" },
     ];
 
     return (
